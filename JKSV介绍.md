@@ -11,6 +11,17 @@
 
 在NHSE编辑好存档以后，把整个存档文件夹复制到SD卡JKSV文件夹，（注意，你的存档文件夹可以改名但是不要使用中文），然后用类似步骤进入Switch的JKSV里面，然后找到你想导入的存档，按一下Y键导入，这样进去游戏就是你修改过的存档了。
 
+## 修改小动物搬家
+[这里](https://gbatemp.net/threads/tutorial-on-how-to-use-the-nhse-house-editor-for-perfect-villager-injection.563202/)有关于小动物搬家的方法，同时也有全部小动物的dump文件
+
+当然操作起来也很简单：
+1. 打开NHSE，点击villager tab，点load villager
+![导入小动物](/pic/load.png)
+2. 从打开的窗口选择想导入的小动物名字文件，例:judy.nhv,弹窗点确定
+3. 点edit house，然后点load，保存即可
+![导入小动物房子](/pic/loadhouse.png)
+4. 然后记得点一下moving out那个box，这样小动物就进入搬家状态了
+
 
 
 ***
