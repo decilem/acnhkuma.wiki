@@ -16,10 +16,12 @@
 
 当然操作起来也很简单：
 1. 打开NHSE，点击villager tab，点load villager
-![导入小动物](/pic/load.png)
+
+![导入小动物](https://github.com/decilem/acnhkuma/raw/main/pic/load.png)
 2. 从打开的窗口选择想导入的小动物名字文件，例:judy.nhv,弹窗点确定
 3. 点edit house，然后点load，保存即可
-![导入小动物房子](/pic/loadhouse.png)
+
+![导入小动物房子](https://github.com/decilem/acnhkuma/raw/main/pic/loadhouse.png)
 4. 然后记得点一下moving out那个box，这样小动物就进入搬家状态了
 
 
