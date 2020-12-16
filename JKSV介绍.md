@@ -21,7 +21,7 @@
 
 2. 从打开的窗口选择想导入的小动物名字文件，例:judy.nhv,弹窗点确定
 
-3. 点edit house，然后点load，保存即可
+3. 点edit house，然后点load，一样选择小动物名字文件，例如：judy.nhvh, 保存即可
 
 ![导入小动物房子](https://github.com/decilem/acnhkuma/raw/main/pic/loadhouse.png)
 
