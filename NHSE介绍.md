@@ -7,6 +7,9 @@ JKSV的存档直接拖到NHSE就可以打开了，打开以后可以在包包里
 另外有个重要的参数叫`flag0`，flag=0的话东西是展示状态，调成20才是扔在地上的样子。
 
 ## 修改小动物搬家
+> 最新版的NHSE有了直接修改小动物的功能，只需要把小动物名称复制在剪贴板里，点一下新加的那个“Replace Villager”按钮，即可一键切换，不需要再导入。
+
+
 [这里](https://gbatemp.net/threads/tutorial-on-how-to-use-the-nhse-house-editor-for-perfect-villager-injection.563202/)有关于小动物搬家的方法，同时也有全部小动物的dump文件
 
 当然操作起来也很简单：
