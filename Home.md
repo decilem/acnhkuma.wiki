@@ -3,7 +3,7 @@
 
 2. NHSE介绍
 
-3. ACNH MobileSpawner逆天工具
+3. ACNH MobileSpawner 逆天工具
 
 Please click the sidebar on the right to see the pages
 
