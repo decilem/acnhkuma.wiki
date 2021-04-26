@@ -1,9 +1,9 @@
 # 动森特辑
-## JKSV介绍
+1. JKSV介绍
 
-## NHSE介绍
+2. NHSE介绍
 
-## MobileSpawner
+3. ACNH MobileSpawner逆天工具
 
 Please click the sidebar on the right to see the pages
 
